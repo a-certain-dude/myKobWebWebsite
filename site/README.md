@@ -1,0 +1,30 @@
+# site
+
+A Kobweb application. To run it, open a terminal in this folder and type
+
+```bash
+$ kobweb run
+```
+
+and then visit http://localhost:8080.
+
+(See https://kobweb.varabyte.com/docs/getting-started/getting-kobweb for how to install the `kobweb` command.)
+
+Its code goes in these places:
+
+* `src/jsMain/`
+  * `kotlin/org/quanbis/mywebsite/site/`
+    * `components/`: layouts, sections, and widgets
+      (see https://kobweb.varabyte.com/docs/concepts/foundation/project-structure#components-and-pages)
+    * `pages/`: pages
+      (see https://kobweb.varabyte.com/docs/concepts/foundation/routing#page)
+    * `AppEntry.kt`: the `@App` function that wraps every page
+  * `resources/`
+    * `public/`: files served as is, like images and the favicon
+    * `markdown/`: Markdown files, which get converted into pages
+      (see https://kobweb.varabyte.com/docs/concepts/foundation/markdown)
+* `src/jvmMain/`
+  * `kotlin/org/quanbis/mywebsite/site/`
+    * `api/`: API routes
+      (see https://kobweb.varabyte.com/docs/concepts/server/fullstack#define-api-routes)
+* `.kobweb/conf.yaml`: the site's title and server settings
